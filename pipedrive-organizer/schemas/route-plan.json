@@ -1,0 +1,36 @@
+{
+  "region": "",
+  "date_range": "",
+  "clusters": [
+    {
+      "cluster_name": "",
+      "base_location": "",
+      "companies": [
+        {
+          "company": "",
+          "pipedrive_org_id": "",
+          "tier": "",
+          "score": null,
+          "address": "",
+          "lat": null,
+          "lng": null,
+          "slot_start": "",
+          "slot_end": "",
+          "primary": true,
+          "backups": [],
+          "reason": "",
+          "travel_to_next_minutes": null
+        }
+      ],
+      "travel_blocks": [
+        {
+          "from": "",
+          "to": "",
+          "minutes": null,
+          "calendar_block_required": true
+        }
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,21 @@
+{
+  "company": "",
+  "pipedrive_org_id": "",
+  "website": "",
+  "address": "",
+  "state": "",
+  "lat": null,
+  "lng": null,
+  "industry": "",
+  "estimated_employees": "",
+  "estimated_revenue": "",
+  "plants_or_facilities": null,
+  "states_served": [],
+  "products": [],
+  "mecal_fit": "",
+  "score": null,
+  "tier": "",
+  "confidence": "",
+  "evidence": [],
+  "last_enriched_at": ""
+}
